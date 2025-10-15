@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PayrollSystem", "PayrollSystem\PayrollSystem.csproj", "{FA43511D-7D86-D4F3-C76A-6F7EEC55DDF0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PayrollSystem (1)", "PayrollSystem (1)", "{C5DE30E4-E73E-AA5B-D270-E48318CD09E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PayrollSystem", "PayrollSystem\PayrollSystem\PayrollSystem.csproj", "{DA27754D-7D09-3E60-B740-1ED0BA5058E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA43511D-7D86-D4F3-C76A-6F7EEC55DDF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA43511D-7D86-D4F3-C76A-6F7EEC55DDF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA43511D-7D86-D4F3-C76A-6F7EEC55DDF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA43511D-7D86-D4F3-C76A-6F7EEC55DDF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA27754D-7D09-3E60-B740-1ED0BA5058E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA27754D-7D09-3E60-B740-1ED0BA5058E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA27754D-7D09-3E60-B740-1ED0BA5058E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA27754D-7D09-3E60-B740-1ED0BA5058E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DA27754D-7D09-3E60-B740-1ED0BA5058E0} = {C5DE30E4-E73E-AA5B-D270-E48318CD09E2}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E22B5FEF-FAE9-4F04-9AE2-1D841D61E058}
+	EndGlobalSection
+EndGlobal
